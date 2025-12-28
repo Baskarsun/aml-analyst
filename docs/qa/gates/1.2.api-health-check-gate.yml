@@ -1,0 +1,17 @@
+gate:
+  story: "1.2.api-health-check"
+  epic: "1. Foundation & Core Infrastructure"
+  decision: "CONCERNS"
+  date: "2025-12-26"
+  reviewer: "Quinn (QA)"
+  rationale: |
+    The implementation logic is sound and matches the architectural requirements. However, the story cannot be fully validated as "Done" because the build system is broken (missing Gradle wrapper) and tests cannot be executed in the current environment. 
+    Code inspection shows that the shared types are correctly mirrored and the integration test suite is well-designed.
+  nfr_check:
+    performance: "N/A for health check logic."
+    security: "Configuration uses plain-text passwords in application.yml; recommend moving to environment variables or secret management for higher environments."
+    reliability: "Dual-DB health check provides good observability into system state."
+  recommendations:
+    - **MUST FIX:** Add the Gradle wrapper (`gradlew`, `gradlew.bat`, `gradle/wrapper/`) to the repository root or `apps/api` to enable CI/CD and local testing.
+    - **IMPROVEMENT:** Implement a global exception handler to ensure `ApiError` format is returned if the controller itself fails (though current logic catches DB errors).
+    - **TECHNICAL:** Verify if `jakarta.*` namespace is consistently used across the project as per Spring Boot 3 standards (though `DataSource` is Java SE).

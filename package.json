@@ -1,0 +1,28 @@
+{
+  "name": "framl-bridge",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FRAML (Fraud + AML) Bridge System Monorepo",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w web",
+    "dev:api": "./gradlew :apps:api:bootRun",
+    "infra:up": "docker compose -f infrastructure/docker-compose.yml up -d",
+    "infra:down": "docker compose -f infrastructure/docker-compose.yml down",
+    "build": "npm run build --workspaces",
+    "test": "npm run test --workspaces"
+  },
+  "keywords": [
+    "aml",
+    "fraud",
+    "framl",
+    "neo4j",
+    "spring-boot",
+    "react"
+  ],
+  "author": "Winston (BMad Architect)",
+  "license": "MIT"
+}

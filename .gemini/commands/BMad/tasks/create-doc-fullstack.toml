@@ -1,0 +1,8 @@
+description: "Executes the BMad Task: Create Doc"
+prompt: """
+CRITICAL: You are to execute the BMad Task defined below.
+
+@{.bmad-core/tasks/create-doc.md}
+
+User Request: Create document using template fullstack-architecture-tmpl.yaml
+"""

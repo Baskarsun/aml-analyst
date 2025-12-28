@@ -1,0 +1,8 @@
+description: "Executes the BMad Task: Create Doc (Temp)"
+prompt: """
+CRITICAL: You are to execute the BMad Task defined below.
+
+@{.gemini/commands/BMad/tasks/create-doc-temp.md}
+
+User Request: Create document using template temp-narrative-arch-tmpl.yaml
+"""

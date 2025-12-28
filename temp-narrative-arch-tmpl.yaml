@@ -1,0 +1,18 @@
+description: "Narrative Architecture for System Flow"
+output_file: "docs/narrative-architecture.md"
+sections:
+  - title: "The Protagonist: The User Persona"
+    instruction: "Define the user as a character. What is their 'Normal World'? What are their frustrations (Ghost), needs, and wants?"
+    elicit: true
+  - title: "The Inciting Incident: The Trigger"
+    instruction: "What disrupts the user's status quo? In this system, what is the 'Call to Adventure' (The Alert/Trigger)?"
+    elicit: true
+  - title: "Rising Action: The Investigation Journey"
+    instruction: "Describe the user's path through the 'Special World' of the system. What obstacles do they face? What tools (Allies) do they use?"
+    elicit: true
+  - title: "The Ordeal: The Critical Decision"
+    instruction: "This is the climax of the user flow. The moment of truth (Fraud vs. Safe). How does the system support this high-stakes moment?"
+    elicit: true
+  - title: "Resolution: The Return"
+    instruction: "The aftermath. Filing the report (SAR). How does the user return to the 'Normal World' changed (or relieved)? What is the reward?"
+    elicit: true

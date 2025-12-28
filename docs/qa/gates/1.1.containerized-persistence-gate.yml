@@ -1,0 +1,16 @@
+gate:
+  story: "1.1.containerized-persistence"
+  epic: "1. Foundation & Core Infrastructure"
+  decision: "PASS"
+  date: "2025-12-26"
+  reviewer: "Quinn (QA)"
+  rationale: |
+    The infrastructure setup for PostgreSQL and Neo4j meets all acceptance criteria and aligns with the defined architecture.
+    The use of container-native healthchecks and external health scripts provides good observability for local development.
+  nfr_check:
+    performance: "N/A for this story"
+    security: "Standard container credentials used; restricted procedure access for Neo4j configured."
+    reliability: "Persistent volumes and healthchecks implemented."
+  recommendations:
+    - Ensure developers have Docker Desktop or equivalent installed and running.
+    - Monitor Neo4j logs on first start to confirm APOC plugin initialization is successful.
